@@ -8,6 +8,12 @@ nobody has to scroll through 4,000 lines to find one exit code.
 
 Understand the concepts behind this build: *Build an AI-Powered GitHub Actions Triage Bot: From Raw Logs to Root Cause.*
 
+> The article link above points to the newsletter archive: the link used
+> before went to an unrelated post, and this article was not found on the
+> archive page. Sources:
+> [newsletter archive](https://techworldwithsahana.substack.com/archive),
+> [the previous, wrong link](https://techworldwithsahana.substack.com/p/circuit-breaker-pattern-vs-rate-limiter).
+
 ![CA01 architecture](../images/CA01-architecture.png)
 
 ## What this is
