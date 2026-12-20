@@ -121,6 +121,20 @@ grounding checks treat every model the same way. Small local models get
 the JSON wrong more often than hosted ones. When they do, the reply is
 rejected and you get the fallback, never a half-parsed answer.
 
+Why these defaults (checked December 2026; providers retire models often,
+so check the lists below if a default model stops working):
+
+- Groq retired `llama-3.3-70b-versatile` on 16 August 2026 and recommends
+  `openai/gpt-oss-120b` instead.
+- Gemini's numbered model names change often; `gemini-flash-latest` follows
+  the current Flash model. Gemini accepts OpenAI-style requests at
+  `https://generativelanguage.googleapis.com/v1beta/openai/`.
+
+Sources:
+- [Groq: model deprecations](https://console.groq.com/docs/deprecations)
+- [Groq: supported models](https://console.groq.com/docs/models)
+- [Gemini API: OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)
+
 ## Try it locally (no GitHub needed)
 
 `examples/sample_build.log` is a real capture of the demo app failing
