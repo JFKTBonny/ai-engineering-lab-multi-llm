@@ -1,4 +1,4 @@
-[![Kubernetes+AI](https://img.shields.io/badge/Kubernetes+AI-0969DA?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/saghosh8/ai-engineering-lab/tree/main/001-kubernetes-ai)
+[![Kubernetes+AI](https://img.shields.io/badge/Kubernetes+AI-0969DA?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm/tree/main/001-kubernetes-ai)
 
 Practical builds that give an LLM controlled, read-only access to
 Kubernetes cluster state to help with investigation and troubleshooting.
@@ -10,8 +10,8 @@ genuinely benefits from a model.
 
 | ID   | Project                                                                                                                      | Article                                                                                                                                                                                                  |
 | ---- | ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| KA01 | [Kubernetes AI Assistant](https://github.com/saghosh8/ai-engineering-lab/tree/main/001-kubernetes-ai/KA01-kubernetes-ai-assistant) | [![Read the article](https://img.shields.io/badge/%F0%9F%93%96%20READ%20THE%20ARTICLE-KA01-F5EEDC?style=for-the-badge&labelColor=1237A)](https://techworldwithsahana.substack.com/p/llm-kubernetes-debugger-crashloopbackoff) |
-| KA02 | [Pod CrashLoop Troubleshooter](https://github.com/saghosh8/ai-engineering-lab/tree/main/001-kubernetes-ai/KA02-pod-crashloop-troubleshooter) | [![Read the article](https://img.shields.io/badge/%F0%9F%93%96%20READ%20THE%20ARTICLE-KA02-F5EEDC?style=for-the-badge&labelColor=1237A)](https://techworldwithsahana.substack.com/p/kubernetes-ai-troubleshooter-crashloopbackoff) |
+| KA01 | [Kubernetes AI Assistant](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm/tree/main/001-kubernetes-ai/KA01-kubernetes-ai-assistant) | [![Read the article](https://img.shields.io/badge/%F0%9F%93%96%20READ%20THE%20ARTICLE-KA01-F5EEDC?style=for-the-badge&labelColor=1237A)](https://techworldwithsahana.substack.com/p/llm-kubernetes-debugger-crashloopbackoff) |
+| KA02 | [Pod CrashLoop Troubleshooter](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm/tree/main/001-kubernetes-ai/KA02-pod-crashloop-troubleshooter) | [![Read the article](https://img.shields.io/badge/%F0%9F%93%96%20READ%20THE%20ARTICLE-KA02-F5EEDC?style=for-the-badge&labelColor=1237A)](https://techworldwithsahana.substack.com/p/kubernetes-ai-troubleshooter-crashloopbackoff) |
 
 More projects in this section are added as new articles are published.
 
@@ -19,5 +19,5 @@ More projects in this section are added as new articles are published.
 
 If you found this repository useful:
 
-[![Stars](https://img.shields.io/github/stars/saghosh8/ai-engineering-lab?style=for-the-badge&logo=github&label=STAR%20THIS%20REPO)](https://github.com/saghosh8/ai-engineering-lab)
-[![Forks](https://img.shields.io/github/forks/saghosh8/ai-engineering-lab?style=for-the-badge&logo=github&label=FORK)](https://github.com/saghosh8/ai-engineering-lab/fork)
+[![Stars](https://img.shields.io/github/stars/JFKTBonny/ai-engineering-lab-multi-llm?style=for-the-badge&logo=github&label=STAR%20THIS%20REPO)](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm)
+[![Forks](https://img.shields.io/github/forks/JFKTBonny/ai-engineering-lab-multi-llm?style=for-the-badge&logo=github&label=FORK)](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm/fork)

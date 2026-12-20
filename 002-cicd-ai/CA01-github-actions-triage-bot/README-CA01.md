@@ -237,5 +237,5 @@ that the demo app's bug still sits on the line the README names.
 
 If you found this repository useful:
 
-[![Stars](https://img.shields.io/github/stars/saghosh8/ai-engineering-lab?style=for-the-badge&logo=github&label=STAR%20THIS%20REPO)](https://github.com/saghosh8/ai-engineering-lab)
-[![Forks](https://img.shields.io/github/forks/saghosh8/ai-engineering-lab?style=for-the-badge&logo=github&label=FORK)](https://github.com/saghosh8/ai-engineering-lab/fork)
+[![Stars](https://img.shields.io/github/stars/JFKTBonny/ai-engineering-lab-multi-llm?style=for-the-badge&logo=github&label=STAR%20THIS%20REPO)](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm)
+[![Forks](https://img.shields.io/github/forks/JFKTBonny/ai-engineering-lab-multi-llm?style=for-the-badge&logo=github&label=FORK)](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm/fork)

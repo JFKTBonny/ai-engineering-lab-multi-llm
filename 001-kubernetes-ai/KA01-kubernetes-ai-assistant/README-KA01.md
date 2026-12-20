@@ -180,11 +180,11 @@ prompt instruction.
 
 If you found this repository useful:
 
-<a href="https://github.com/saghosh8/ai-engineering-lab">
-  <img src="https://img.shields.io/github/stars/saghosh8/ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=STAR%20THIS%20REPO" />
+<a href="https://github.com/JFKTBonny/ai-engineering-lab-multi-llm">
+  <img src="https://img.shields.io/github/stars/JFKTBonny/ai-engineering-lab-multi-llm?style=for-the-badge&logo=github&logoColor=white&label=STAR%20THIS%20REPO" />
 </a>
-<a href="https://github.com/saghosh8/ai-engineering-lab/fork">
-  <img src="https://img.shields.io/github/forks/saghosh8/ai-engineering-lab?style=for-the-badge&logo=github&label=FORK" />
+<a href="https://github.com/JFKTBonny/ai-engineering-lab-multi-llm/fork">
+  <img src="https://img.shields.io/github/forks/JFKTBonny/ai-engineering-lab-multi-llm?style=for-the-badge&logo=github&label=FORK" />
 </a>
 
 ---

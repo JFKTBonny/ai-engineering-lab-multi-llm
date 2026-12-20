@@ -12,8 +12,8 @@ Read the full walkthrough: [Build an AI CI/CD Log Analyzer to Debug Pipeline Fai
 ## Quick start (2 minutes, no API key)
 
 ```
-git clone https://github.com/saghosh8/ai-engineering-lab.git
-cd ai-engineering-lab/002-cicd-ai/CA02-ci-failure-analyzer
+git clone https://github.com/JFKTBonny/ai-engineering-lab-multi-llm.git
+cd ai-engineering-lab-multi-llm/002-cicd-ai/CA02-ci-failure-analyzer
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -347,5 +347,5 @@ workflow file's trigger, permissions and shell safety.
 
 If you found this repository useful:
 
-[![Stars](https://img.shields.io/github/stars/saghosh8/ai-engineering-lab?style=for-the-badge&logo=github&label=STAR%20THIS%20REPO)](https://github.com/saghosh8/ai-engineering-lab)
-[![Forks](https://img.shields.io/github/forks/saghosh8/ai-engineering-lab?style=for-the-badge&logo=github&label=FORK)](https://github.com/saghosh8/ai-engineering-lab/fork)
+[![Stars](https://img.shields.io/github/stars/JFKTBonny/ai-engineering-lab-multi-llm?style=for-the-badge&logo=github&label=STAR%20THIS%20REPO)](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm)
+[![Forks](https://img.shields.io/github/forks/JFKTBonny/ai-engineering-lab-multi-llm?style=for-the-badge&logo=github&label=FORK)](https://github.com/JFKTBonny/ai-engineering-lab-multi-llm/fork)
